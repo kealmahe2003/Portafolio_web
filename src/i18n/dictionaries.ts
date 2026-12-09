@@ -2,9 +2,9 @@ import type { Locale } from "./config";
 
 const es = {
   meta: {
-    title: "Kevin Alexander Marín — Full Stack Developer",
+    title: "Kevin Alexander Marín — Desarrollador Full Stack",
     description:
-      "Desarrollador Full Stack freelance y estudiante de último año de Ingeniería de Sistemas en la Universidad del Valle. Construí el POS de Crepes & Kaffee: más de 2.200 ventas. Disponible para práctica o rol junior.",
+      "Desarrollador Full Stack freelance y estudiante de último año de Ingeniería de Sistemas en la Universidad del Valle. Creé el POS de Crepes & Kaffee (+2.200 ventas) y hoy lidero un equipo de 4 en su segunda versión, en producción. Disponible para práctica o rol junior.",
   },
   nav: {
     projects: "Proyectos",
@@ -16,16 +16,16 @@ const es = {
   },
   hero: {
     availability: "Disponible para práctica o rol junior · con aval de la universidad",
-    title: "Full Stack Developer",
+    title: "Desarrollador Full Stack",
     value:
-      "Construyo software para resolver problemas reales, desde los requisitos hasta producción.",
+      "Construyo software para resolver problemas reales, desde los requerimientos hasta producción.",
     viewProjects: "Ver proyectos",
     downloadCv: "Descargar CV",
     photoAlt: "Retrato de Kevin Alexander Marín",
     facts: {
       location: { label: "Ubicación", value: "Zarzal, Valle del Cauca, Colombia", detail: "" },
       studies: { label: "Estudios", value: "Ingeniería de Sistemas · Universidad del Valle", detail: "2021 – Actualidad" },
-      experience: { label: "Experiencia", value: "Full Stack Developer (Freelance) · Crepes & Kaffee", detail: "Sep. 2025 – Actualidad" },
+      experience: { label: "Experiencia", value: "Desarrollador Full Stack (Freelance) · Crepes & Kaffee", detail: "Sep. 2025 – Actualidad" },
     },
   },
   featured: {
@@ -47,9 +47,9 @@ const es = {
   about: {
     title: "Sobre mí",
     paragraphs: [
-      "Soy estudiante de último año de Ingeniería de Sistemas en la Universidad del Valle (finalización prevista en 2027) y desarrollador Full Stack freelance. Como único responsable técnico, construí desde cero el POS de Crepes & Kaffee: reemplazó las comandas en papel del negocio y ha registrado más de 2.200 ventas sin interrupciones.",
-      "He trabajado todo el proceso: levantar requerimientos con personas no técnicas, construir, probar, documentar y dar soporte. Trabajo con agentes de IA configurados con instrucciones de proyecto, documentación y registros de decisiones de arquitectura (ADR), y reviso el código que generan antes de aceptarlo.",
-      "Busco una práctica o un rol junior en TI donde aportar en desarrollo de software, datos o automatización de procesos, aprender de un equipo profesional y crecer en despliegue e infraestructura; hoy estoy aprendiendo Docker. Me mueven las ganas de aprender (aprendí NestJS para la segunda versión del POS), la autonomía y convertir las necesidades de personas no técnicas en software que usan a diario.",
+      "Soy estudiante de último año de Ingeniería de Sistemas en la Universidad del Valle (finalización prevista en 2027) y desarrollador Full Stack freelance. Creé solo la primera versión del POS de Crepes & Kaffee, que reemplazó las comandas en papel y registró más de 2.200 ventas. Hoy lidero técnicamente un equipo de 4 personas en la segunda versión, ya en producción: una aplicación multiusuario con React, TypeScript, NestJS y PostgreSQL, desplegada con Docker y GitHub Actions.",
+      "He llevado el POS de punta a punta: levanté los requerimientos con los dueños, usuarios no técnicos que hoy lo usan a diario; definí la arquitectura, repartí el trabajo, revisé pull requests y doy soporte en producción. Aprendí NestJS y Docker para construir y desplegar la segunda versión. Trabajo con Claude Code configurado con instrucciones de proyecto y registros de decisiones de arquitectura (ADR), y reviso el código que genera antes de aceptarlo.",
+      "Busco una práctica o un rol junior en TI donde aportar en desarrollo de software, aprender de un equipo profesional y seguir creciendo en despliegue e infraestructura.",
     ],
     languages: { label: "Idiomas", value: "Español (nativo) · Inglés (B1, lectura de documentación técnica)" },
   },
@@ -57,28 +57,37 @@ const es = {
     title: "Stack tecnológico",
     groups: [
       { label: "Lenguajes", items: ["TypeScript", "JavaScript", "SQL", "HTML", "CSS", "Java y Python (conocimientos)"] },
-      { label: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "Angular (nivel inicial)"] },
-      { label: "Backend", items: ["Node.js", "NestJS", "APIs REST", "Prisma ORM", "Arquitectura en capas"] },
-      { label: "Bases de datos", items: ["PostgreSQL", "MySQL"] },
-      { label: "Pruebas", items: ["Jest", "Vitest", "Postman"] },
+      { label: "Frontend", items: ["React", "Vite", "Next.js", "Tailwind CSS", "Zustand", "Recharts", "Angular (nivel inicial)"] },
+      {
+        label: "Backend y datos",
+        items: ["Node.js", "NestJS", "APIs REST", "Server-Sent Events", "Prisma ORM", "PostgreSQL", "MySQL"],
+      },
+      { label: "Arquitectura", items: ["Monolito modular", "Arquitectura en capas", "ADR"] },
+      { label: "Pruebas", items: ["Vitest", "Jest", "supertest", "Postman", "Playwright"] },
+      {
+        label: "DevOps",
+        items: ["Docker", "GitHub Actions (CI/CD)", "GHCR", "Caddy", "Despliegue en VPS", "Vercel", "Railway"],
+      },
       {
         label: "IA",
-        items: [
-          "Claude Code (uso actual)",
-          "Modelos de Gemini (uso previo en desarrollo)",
-          "API de Gemini (chatbots en proyectos universitarios)",
-          "Configuración de agentes con CLAUDE.md / AGENTS.md y ADR",
-        ],
+        items: ["Claude Code", "Gemini", "API de Gemini (chatbots)", "Agentes con CLAUDE.md, AGENTS.md y ADR"],
       },
-      { label: "Herramientas", items: ["Git", "GitHub", "Vercel", "Railway", "Jira", "Figma"] },
-      { label: "Metodologías", items: ["Scrum", "Historias de usuario", "Casos de uso"] },
-      { label: "En aprendizaje", items: ["Docker", "Interés en Linux y AWS"] },
+      {
+        label: "Herramientas y metodologías",
+        items: ["Git", "GitHub", "Jira", "Figma", "Scrum", "Historias de usuario", "Casos de uso"],
+      },
     ],
   },
   experience: {
     title: "Experiencia y formación",
     items: [
-      { period: "Sep. 2025 – Actualidad", role: "Full Stack Developer (Freelance)", place: "Crepes & Kaffee", detail: "" },
+      {
+        period: "Sep. 2025 – Actualidad",
+        role: "Desarrollador Full Stack (Freelance)",
+        place: "Crepes & Kaffee",
+        detail:
+          "Sistema POS de la cafetería. Creé solo la v1, que reemplazó las comandas en papel y registró más de 2.200 ventas; en la v2, ya en producción, soy líder técnico de un equipo de 4 personas.",
+      },
       {
         period: "2021 – Previsto 2027",
         role: "Ingeniería de Sistemas",
@@ -92,7 +101,7 @@ const es = {
     title: "Contacto",
     body: "¿Tienes una práctica, un rol junior o un proyecto? Escríbeme.",
     availability:
-      "Busco una práctica o un rol junior en TI: desarrollo de software, datos o automatización de procesos. Cuento con aval de la universidad para realizar la práctica.",
+      "Busco una práctica o un rol junior en TI en desarrollo de software. Cuento con aval de la universidad para realizar la práctica.",
     email: "Correo",
   },
   footer: {
@@ -106,7 +115,7 @@ const en: Dictionary = {
   meta: {
     title: "Kevin Alexander Marín — Full Stack Developer",
     description:
-      "Freelance Full Stack Developer and final-year Systems Engineering student at Universidad del Valle. I built the Crepes & Kaffee POS: 2,200+ sales. Available for an internship or junior role.",
+      "Freelance Full Stack Developer and final-year Systems Engineering student at Universidad del Valle. I built the Crepes & Kaffee POS (2,200+ sales) and now lead a 4-person team on its second version, in production. Available for an internship or junior role.",
   },
   nav: {
     projects: "Projects",
@@ -120,7 +129,7 @@ const en: Dictionary = {
     availability: "Available for an internship or junior role · internship approved by my university",
     title: "Full Stack Developer",
     value:
-      "I build software that solves real-world problems, from requirements gathering to deployment and maintenance.",
+      "I build software that solves real-world problems, from requirements to production.",
     viewProjects: "View projects",
     downloadCv: "Download CV",
     photoAlt: "Portrait of Kevin Alexander Marín",
@@ -149,9 +158,9 @@ const en: Dictionary = {
   about: {
     title: "About",
     paragraphs: [
-      "I'm a final-year Systems Engineering student at Universidad del Valle (expected graduation 2027) and a freelance Full Stack Developer. As the sole technical lead, I built the Crepes & Kaffee POS from scratch: it replaced the business's paper order tickets and has recorded more than 2,200 sales without interruptions.",
-      "I've worked through the whole process: gathering requirements with non-technical people, building, testing, documenting and supporting. I work with AI agents set up with project instructions, documentation and architecture decision records (ADRs), and I review the code they generate before accepting it.",
-      "I'm looking for an internship or a junior IT role where I can contribute to software development, data or process automation, learn from a professional team and grow into deployment and infrastructure; I'm currently learning Docker. I'm driven by a willingness to learn (I learned NestJS for the second version of the POS), autonomy, and turning the needs of non-technical people into software they use every day.",
+      "I'm a final-year Systems Engineering student at Universidad del Valle (expected graduation 2027) and a freelance Full Stack Developer. I built the first version of the Crepes & Kaffee POS on my own: it replaced the paper order tickets and recorded more than 2,200 sales. Today I'm the technical lead of a 4-person team on the second version, already in production: a multi-user application with React, TypeScript, NestJS and PostgreSQL, deployed with Docker and GitHub Actions.",
+      "I've taken the POS end to end: I gathered requirements from the owners, non-technical users who now use it every day; I defined the architecture, split the work, reviewed pull requests and support it in production. I learned NestJS and Docker to build and deploy the second version. I work with Claude Code set up with project instructions and architecture decision records (ADRs), and I review the code it generates before accepting it.",
+      "I'm looking for an internship or a junior IT role where I can contribute to software development, learn from a professional team and keep growing in deployment and infrastructure.",
     ],
     languages: { label: "Languages", value: "Spanish (native) · English (B1, reading technical documentation)" },
   },
@@ -159,28 +168,37 @@ const en: Dictionary = {
     title: "Tech stack",
     groups: [
       { label: "Languages", items: ["TypeScript", "JavaScript", "SQL", "HTML", "CSS", "Java and Python (working knowledge)"] },
-      { label: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "Angular (beginner)"] },
-      { label: "Backend", items: ["Node.js", "NestJS", "REST APIs", "Prisma ORM", "Layered architecture"] },
-      { label: "Databases", items: ["PostgreSQL", "MySQL"] },
-      { label: "Testing", items: ["Jest", "Vitest", "Postman"] },
+      { label: "Frontend", items: ["React", "Vite", "Next.js", "Tailwind CSS", "Zustand", "Recharts", "Angular (beginner)"] },
+      {
+        label: "Backend & data",
+        items: ["Node.js", "NestJS", "REST APIs", "Server-Sent Events", "Prisma ORM", "PostgreSQL", "MySQL"],
+      },
+      { label: "Architecture", items: ["Modular monolith", "Layered architecture", "ADRs"] },
+      { label: "Testing", items: ["Vitest", "Jest", "supertest", "Postman", "Playwright"] },
+      {
+        label: "DevOps",
+        items: ["Docker", "GitHub Actions (CI/CD)", "GHCR", "Caddy", "VPS deployment", "Vercel", "Railway"],
+      },
       {
         label: "AI",
-        items: [
-          "Claude Code (current)",
-          "Gemini models (previously, for development)",
-          "Gemini API (chatbots in university projects)",
-          "Agent setup with CLAUDE.md / AGENTS.md and ADRs",
-        ],
+        items: ["Claude Code", "Gemini", "Gemini API (chatbots)", "Agents set up with CLAUDE.md, AGENTS.md and ADRs"],
       },
-      { label: "Tools", items: ["Git", "GitHub", "Vercel", "Railway", "Jira", "Figma"] },
-      { label: "Methodologies", items: ["Scrum", "User stories", "Use cases"] },
-      { label: "Currently learning", items: ["Docker", "Interested in Linux and AWS"] },
+      {
+        label: "Tools & methodologies",
+        items: ["Git", "GitHub", "Jira", "Figma", "Scrum", "User stories", "Use cases"],
+      },
     ],
   },
   experience: {
     title: "Experience & education",
     items: [
-      { period: "Sep 2025 – Present", role: "Full Stack Developer (Freelance)", place: "Crepes & Kaffee", detail: "" },
+      {
+        period: "Sep 2025 – Present",
+        role: "Full Stack Developer (Freelance)",
+        place: "Crepes & Kaffee",
+        detail:
+          "The café's POS system. I built v1 on my own: it replaced the paper order tickets and recorded more than 2,200 sales. On v2, already in production, I'm the technical lead of a 4-person team.",
+      },
       {
         period: "2021 – Expected 2027",
         role: "Systems Engineering",
@@ -194,7 +212,7 @@ const en: Dictionary = {
     title: "Contact",
     body: "Have an internship, a junior role or a project? Get in touch.",
     availability:
-      "I'm looking for an internship or a junior IT role: software development, data or process automation. My university has approved me to do an internship.",
+      "I'm looking for an internship or a junior IT role in software development. My university has approved me to do an internship.",
     email: "Email",
   },
   footer: {
