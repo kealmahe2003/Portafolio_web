@@ -30,7 +30,7 @@ const es = {
   },
   featured: {
     eyebrow: "Proyecto principal",
-    metric: "+2.200 ventas registradas sin interrupciones",
+    metric: "+2.200 ventas registradas con la v1 · v2 en producción con despliegue continuo",
     readCase: "Leer caso de estudio",
   },
   projects: {
@@ -132,7 +132,7 @@ const en: Dictionary = {
   },
   featured: {
     eyebrow: "Featured project",
-    metric: "2,200+ sales recorded without interruptions",
+    metric: "2,200+ sales recorded with v1 · v2 in production with continuous deployment",
     readCase: "Read case study",
   },
   projects: {

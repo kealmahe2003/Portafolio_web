@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/projects
   if (!hasLocale(locale) || !project) return {};
   return {
     title: project.name,
-    description: project.summary[locale],
+    description: (project.intro ?? project.summary)[locale],
     alternates: {
       canonical: projectsPath(locale, slug),
       languages: Object.fromEntries(locales.map((l) => [l, projectsPath(l, slug)])),
@@ -41,7 +41,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/[locale]/pro
           <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{project.name}</h1>
           {project.status && <StatusBadge label={dict.projects.status[project.status]} />}
         </div>
-        <p className="mt-4 max-w-2xl text-lg text-muted">{project.summary[locale]}</p>
+        <p className="mt-4 max-w-2xl text-lg text-muted">{(project.intro ?? project.summary)[locale]}</p>
         <div className="mt-6">
           <StackList stack={project.stack} />
         </div>
@@ -57,16 +57,28 @@ export default async function CaseStudyPage({ params }: PageProps<"/[locale]/pro
         )}
       </header>
       <div className="max-w-2xl">
-        {project.caseStudy.map((section) => (
-          <section
-            key={section.title.en}
-            id={section.title.en.toLowerCase().replace(/\W+/g, "-")}
-            className="scroll-mt-20 border-b border-border py-8 last:border-0"
-          >
-            <h2 className="text-lg font-semibold">{section.title[locale]}</h2>
-            <p className="mt-3 leading-relaxed text-muted">{section.body[locale]}</p>
-          </section>
-        ))}
+        {project.caseStudy.map((section) => {
+          const List = section.ordered ? "ol" : "ul";
+          return (
+            <section
+              key={section.title.en}
+              id={section.title.en.toLowerCase().replace(/\W+/g, "-")}
+              className="scroll-mt-20 border-b border-border py-8 last:border-0"
+            >
+              <h2 className="text-lg font-semibold">{section.title[locale]}</h2>
+              {section.body && <p className="mt-3 leading-relaxed text-muted">{section.body[locale]}</p>}
+              {section.items && (
+                <List
+                  className={`mt-3 space-y-2 pl-5 leading-relaxed text-muted ${section.ordered ? "list-decimal" : "list-disc"}`}
+                >
+                  {section.items.map((item) => (
+                    <li key={item.en}>{item[locale]}</li>
+                  ))}
+                </List>
+              )}
+            </section>
+          );
+        })}
       </div>
     </article>
   );
