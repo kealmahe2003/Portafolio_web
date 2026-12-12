@@ -43,6 +43,10 @@ const es = {
     repo: "Código",
     stack: "Stack",
     back: "Volver a proyectos",
+    videos: {
+      title: "Demo en video",
+      note: "Grabado en un entorno de pruebas aislado, con datos de prueba. No se muestran datos reales del negocio ni de sus clientes.",
+    },
   },
   about: {
     title: "Sobre mí",
@@ -56,25 +60,25 @@ const es = {
   skills: {
     title: "Stack tecnológico",
     groups: [
-      { label: "Lenguajes", items: ["TypeScript", "JavaScript", "SQL", "HTML", "CSS", "Java y Python (conocimientos)"] },
-      { label: "Frontend", items: ["React", "Vite", "Next.js", "Tailwind CSS", "Zustand", "Recharts", "Angular (nivel inicial)"] },
+      { label: "Lenguajes", items: ["TypeScript", "JavaScript", "HTML", "CSS"] },
+      { label: "Frontend", items: ["React", "Vite", "Next.js", "Tailwind CSS", "Zustand", "Recharts"] },
       {
         label: "Backend y datos",
-        items: ["Node.js", "NestJS", "APIs REST", "Server-Sent Events", "Prisma ORM", "PostgreSQL", "MySQL"],
+        items: ["Node.js", "NestJS", "APIs REST", "Server-Sent Events", "Prisma ORM", "PostgreSQL"],
       },
       { label: "Arquitectura", items: ["Monolito modular", "Arquitectura en capas", "ADR"] },
-      { label: "Pruebas", items: ["Vitest", "Jest", "supertest", "Postman", "Playwright"] },
+      { label: "Pruebas", items: ["Vitest", "supertest", "Playwright"] },
       {
         label: "DevOps",
-        items: ["Docker", "GitHub Actions (CI/CD)", "GHCR", "Caddy", "Despliegue en VPS", "Vercel", "Railway"],
+        items: ["Docker", "GitHub Actions (CI/CD)", "GHCR", "Caddy", "Despliegue en VPS", "Vercel"],
       },
       {
         label: "IA",
-        items: ["Claude Code", "Gemini", "API de Gemini (chatbots)", "Agentes con CLAUDE.md, AGENTS.md y ADR"],
+        items: ["Claude Code", "API de Gemini (chatbots)", "Agentes con CLAUDE.md, AGENTS.md y ADR"],
       },
       {
         label: "Herramientas y metodologías",
-        items: ["Git", "GitHub", "Jira", "Figma", "Scrum", "Historias de usuario", "Casos de uso"],
+        items: ["Git", "GitHub", "Historias de usuario"],
       },
     ],
   },
@@ -154,6 +158,10 @@ const en: Dictionary = {
     repo: "Code",
     stack: "Stack",
     back: "Back to projects",
+    videos: {
+      title: "Video demo",
+      note: "Recorded in an isolated test environment with test data. No real business or customer data is shown.",
+    },
   },
   about: {
     title: "About",
@@ -167,25 +175,25 @@ const en: Dictionary = {
   skills: {
     title: "Tech stack",
     groups: [
-      { label: "Languages", items: ["TypeScript", "JavaScript", "SQL", "HTML", "CSS", "Java and Python (working knowledge)"] },
-      { label: "Frontend", items: ["React", "Vite", "Next.js", "Tailwind CSS", "Zustand", "Recharts", "Angular (beginner)"] },
+      { label: "Languages", items: ["TypeScript", "JavaScript", "HTML", "CSS"] },
+      { label: "Frontend", items: ["React", "Vite", "Next.js", "Tailwind CSS", "Zustand", "Recharts"] },
       {
         label: "Backend & data",
-        items: ["Node.js", "NestJS", "REST APIs", "Server-Sent Events", "Prisma ORM", "PostgreSQL", "MySQL"],
+        items: ["Node.js", "NestJS", "REST APIs", "Server-Sent Events", "Prisma ORM", "PostgreSQL"],
       },
       { label: "Architecture", items: ["Modular monolith", "Layered architecture", "ADRs"] },
-      { label: "Testing", items: ["Vitest", "Jest", "supertest", "Postman", "Playwright"] },
+      { label: "Testing", items: ["Vitest", "supertest", "Playwright"] },
       {
         label: "DevOps",
-        items: ["Docker", "GitHub Actions (CI/CD)", "GHCR", "Caddy", "VPS deployment", "Vercel", "Railway"],
+        items: ["Docker", "GitHub Actions (CI/CD)", "GHCR", "Caddy", "VPS deployment", "Vercel"],
       },
       {
         label: "AI",
-        items: ["Claude Code", "Gemini", "Gemini API (chatbots)", "Agents set up with CLAUDE.md, AGENTS.md and ADRs"],
+        items: ["Claude Code", "Gemini API (chatbots)", "Agents set up with CLAUDE.md, AGENTS.md and ADRs"],
       },
       {
         label: "Tools & methodologies",
-        items: ["Git", "GitHub", "Jira", "Figma", "Scrum", "User stories", "Use cases"],
+        items: ["Git", "GitHub", "User stories"],
       },
     ],
   },

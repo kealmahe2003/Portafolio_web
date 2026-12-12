@@ -14,6 +14,8 @@ export type Project = {
   intro?: Localized;
   links?: { demo?: string; repo?: string };
   image?: { src: StaticImageData; alt: Localized };
+  /** Demo videos (1920x1080 MP4 in public/videos). */
+  videos?: { src: string; title: Localized; description: Localized }[];
   caseStudy?: { title: Localized; body?: Localized; items?: Localized[]; ordered?: boolean }[];
 };
 
@@ -38,6 +40,24 @@ export const projects: Project[] = [
         en: "Kevin Alexander Marín in front of the Crepes & Kaffee mural",
       },
     },
+    videos: [
+      {
+        src: "/videos/pos-pedido-tiempo-real.mp4",
+        title: { es: "Flujo de un pedido en tiempo real", en: "An order's flow in real time" },
+        description: {
+          es: "El flujo principal de un pedido, visto a la vez en un PC y en un teléfono: lo que se registra en un dispositivo aparece en el otro en tiempo real.",
+          en: "The main flow of an order, shown on a PC and a phone at the same time: what is recorded on one device shows up on the other in real time.",
+        },
+      },
+      {
+        src: "/videos/pos-temas-reportes.mp4",
+        title: { es: "Temas y reportes", en: "Themes and reports" },
+        description: {
+          es: "La personalización de la interfaz con temas y un recorrido por parte del módulo de reportes.",
+          en: "Customizing the interface with themes, and a look at part of the reports module.",
+        },
+      },
+    ],
     caseStudy: [
       {
         title: { es: "Contexto y problema", en: "Context and problem" },

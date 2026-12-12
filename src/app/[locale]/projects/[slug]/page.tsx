@@ -56,6 +56,34 @@ export default async function CaseStudyPage({ params }: PageProps<"/[locale]/pro
           />
         )}
       </header>
+      {project.videos && (
+        <section aria-labelledby="demo" className="border-b border-border py-10">
+          <h2 id="demo" className="scroll-mt-20 text-lg font-semibold">
+            {dict.projects.videos.title}
+          </h2>
+          <p className="mt-3 max-w-2xl text-sm text-muted">{dict.projects.videos.note}</p>
+          <div className="mt-8 space-y-10">
+            {project.videos.map((video) => (
+              <figure key={video.src}>
+                <video
+                  src={video.src}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  width={1920}
+                  height={1080}
+                  aria-label={video.title[locale]}
+                  className="aspect-video w-full rounded-xl border border-border bg-surface"
+                />
+                <figcaption className="mt-3 max-w-2xl">
+                  <span className="font-medium">{video.title[locale]}</span>
+                  <span className="mt-1 block leading-relaxed text-muted">{video.description[locale]}</span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
       <div className="max-w-2xl">
         {project.caseStudy.map((section) => {
           const List = section.ordered ? "ol" : "ul";

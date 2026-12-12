@@ -19,9 +19,10 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dictionary 
         </Link>
         <nav className="hidden gap-6 text-sm text-muted sm:flex">
           {anchors.map(([id, label]) => (
-            <Link key={id} href={`/${locale}#${id}`} className="hover:text-foreground">
+            // Plain <a>: next/link ignores a click when the URL already has this hash, so it wouldn't scroll.
+            <a key={id} href={`/${locale}#${id}`} className="hover:text-foreground">
               {label}
-            </Link>
+            </a>
           ))}
         </nav>
         <div className="flex items-center gap-2">

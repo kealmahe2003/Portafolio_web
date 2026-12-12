@@ -62,9 +62,9 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
           <div className="lg:col-start-1 lg:row-start-2">
             <p className="max-w-xl text-lg text-muted lg:mt-6">{dict.hero.value}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href={`/${locale}#projects`} className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition-opacity hover:opacity-90">
+              <a href="#projects" className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition-opacity hover:opacity-90">
                 {dict.hero.viewProjects}
-              </Link>
+              </a>
               <a href="/cv.pdf" download className="rounded-md border border-border bg-background/50 px-4 py-2 text-sm font-medium transition-colors hover:bg-background">
                 {dict.hero.downloadCv} ↓
               </a>
